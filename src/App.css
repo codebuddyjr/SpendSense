@@ -1,0 +1,124 @@
+/* ─── App-level utilities ─── */
+
+/* Stat card accent strips */
+.stat-accent-emerald {
+  border-left: 3px solid hsl(162 63% 46%);
+}
+.stat-accent-red {
+  border-left: 3px solid hsl(0 62% 55%);
+}
+.stat-accent-green {
+  border-left: 3px solid hsl(142 71% 45%);
+}
+.stat-accent-amber {
+  border-left: 3px solid hsl(38 92% 50%);
+}
+
+/* Icon container backgrounds */
+.icon-bg-emerald {
+  background: hsl(162 63% 46% / 0.12);
+  color: hsl(162 63% 56%);
+}
+.icon-bg-red {
+  background: hsl(0 62% 50% / 0.12);
+  color: hsl(0 62% 60%);
+}
+.icon-bg-green {
+  background: hsl(142 71% 45% / 0.12);
+  color: hsl(142 71% 55%);
+}
+.icon-bg-amber {
+  background: hsl(38 92% 50% / 0.12);
+  color: hsl(38 92% 60%);
+}
+.icon-bg-blue {
+  background: hsl(217 91% 60% / 0.12);
+  color: hsl(217 91% 70%);
+}
+
+/* Gradient badge backgrounds */
+.badge-gradient-success {
+  background: linear-gradient(135deg, hsl(142 71% 45% / 0.15) 0%, hsl(162 63% 46% / 0.1) 100%);
+  color: hsl(142 71% 55%);
+  border-color: hsl(142 71% 45% / 0.2);
+}
+.badge-gradient-warning {
+  background: linear-gradient(135deg, hsl(38 92% 50% / 0.15) 0%, hsl(45 93% 47% / 0.1) 100%);
+  color: hsl(38 92% 65%);
+  border-color: hsl(38 92% 50% / 0.2);
+}
+.badge-gradient-danger {
+  background: linear-gradient(135deg, hsl(0 62% 50% / 0.15) 0%, hsl(350 80% 50% / 0.1) 100%);
+  color: hsl(0 62% 65%);
+  border-color: hsl(0 62% 50% / 0.2);
+}
+
+/* Transaction row hover */
+.tx-row {
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 0.75rem;
+}
+.tx-row:hover {
+  background: hsl(var(--muted) / 0.35);
+  box-shadow: 0 0 0 1px hsl(var(--border) / 0.3);
+}
+
+/* Select dropdown styling for dark mode */
+select {
+  background-color: hsl(var(--muted) / 0.5);
+  color: hsl(var(--foreground));
+  border-color: hsl(var(--border));
+}
+select option {
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+}
+
+/* Drag zone animation */
+.drag-zone {
+  transition: border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+.drag-zone:hover {
+  border-color: hsl(162 63% 46% / 0.4);
+  box-shadow: 0 0 30px hsl(162 63% 46% / 0.06);
+}
+.drag-zone.active {
+  border-color: hsl(162 63% 46% / 0.6);
+  background: hsl(162 63% 46% / 0.04);
+  box-shadow: 0 0 40px hsl(162 63% 46% / 0.1);
+}
+
+/* Page enter animation wrapper */
+.page-enter > * {
+  opacity: 0;
+  animation: fadeInUp 0.45s ease-out forwards;
+}
+.page-enter > *:nth-child(1) { animation-delay: 0ms; }
+.page-enter > *:nth-child(2) { animation-delay: 80ms; }
+.page-enter > *:nth-child(3) { animation-delay: 160ms; }
+.page-enter > *:nth-child(4) { animation-delay: 240ms; }
+.page-enter > *:nth-child(5) { animation-delay: 320ms; }
+.page-enter > *:nth-child(6) { animation-delay: 400ms; }
+
+/* Chart container */
+.chart-container {
+  background: hsl(var(--card) / 0.5);
+  border-radius: var(--radius);
+}
+
+/* Recharts dark theme overrides */
+.recharts-text {
+  fill: hsl(var(--muted-foreground)) !important;
+}
+.recharts-cartesian-grid line {
+  stroke: hsl(var(--border) / 0.4) !important;
+}
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: hsl(var(--card)) !important;
+  border: 1px solid hsl(var(--border)) !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 8px 32px hsl(var(--background) / 0.5) !important;
+}
+.recharts-tooltip-item {
+  color: hsl(var(--foreground)) !important;
+}
